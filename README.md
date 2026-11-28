@@ -96,6 +96,7 @@ Each release has a `SHA256SUMS.txt` and notes that say what was and was not test
 | [Layouts](docs/layouts.md) | The editor, groups, per-layout settings, import and export |
 | [Troubleshooting](docs/troubleshooting.md) | Controller numbering, admin prompts, connection problems |
 | [Protocol](docs/protocol.md) | The wire format for the app and the browser |
+| [Roadmap](ROADMAP.md) | Where AirDeck is heading and the research behind it |
 
 Building from source is covered in each repo: the [PC server](https://github.com/horse-3903/AirDeck-PC/tree/main/docs) and the [Android app](https://github.com/horse-3903/AirDeck-Mobile/tree/main/docs).
 
