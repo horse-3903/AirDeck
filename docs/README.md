@@ -10,6 +10,7 @@
 ## Reference
 
 - [Protocol](protocol.md): the wire format for the app and the browser
+- [Measuring latency](latency.md): the live readout and the test script
 
 ## Building from source
 
