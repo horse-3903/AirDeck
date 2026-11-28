@@ -55,3 +55,12 @@ Bit flags from `GameButtons.h`, used in the app protocol and mapped by name in t
 ## Security
 
 There is no encryption and no login. Anyone on the network who has the address can connect, so use it on networks you trust.
+
+## Dropping silent devices
+
+A phone that loses its connection without saying goodbye, for example by changing networks, switching to flight mode or running out of battery, leaves the server with a connection that looks open. Two things clear it:
+
+- **TCP keepalive.** Every connection sends keepalive probes after 5 seconds of silence, so a dead link is found in about 10 seconds. This covers any client.
+- **Silence timeout.** A device that answers pings (the app with `|ping` in its hello, and every browser) is dropped if nothing arrives from it for 8 seconds (12 for a browser). Dropping frees its controller slot and releases its virtual controller.
+
+`server/idle_timeout_s` in `AirDeck.ini` overrides the silence timeouts, in seconds. It is meant for testing.

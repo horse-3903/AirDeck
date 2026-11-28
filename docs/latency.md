@@ -4,7 +4,7 @@ AirDeck has two ways to see how long input takes: the live readout in the app, a
 
 ## Live readout
 
-Each controller card on the server page shows the round trip time to its phone or browser, measured every two seconds. Hover it for the best, average and worst of the last 30 pings. With Debug mode on, the log also gets a summary every 30 seconds. This is the real figure for your Wi-Fi, hotspot or USB tethering, because it includes the phone.
+Each controller card on the server page shows the round trip time to its phone or browser, measured twice a second. Hover it for the best, average and worst of the last 120 pings. With Debug mode on, the log also gets the minimum, median, mean, 95th percentile and maximum every 10 seconds. This is the real figure for your Wi-Fi, hotspot or USB tethering, because it includes the phone.
 
 ## Test script
 
@@ -59,3 +59,17 @@ Two runs on one phone and PC, with the screen on and nothing else playing over B
 | 400, 12 ms apart | 25.0 ms | 64.4 ms | 144.8 ms | 292.4 ms | 23.9 ms |
 
 The typical round trip is about 25 ms and the best case is about 9 ms, but one in twenty packets takes over 60 ms and the worst reach hundreds. Spikes like that are what make a controller feel unreliable, so Bluetooth would suit casual games better than fast ones. This is a small test: other Bluetooth devices, the phone's power saving and the radio environment can all change it. Compare it with the live readout over Wi-Fi or USB tethering on the same setup.
+
+## Comparing connections
+
+The same phone and PC, measured with the live readout (the debug log summary after about a minute, 120 pings). The PC was on wired Ethernet and the phone's screen was on. Bluetooth comes from the test script above, which times a plain echo rather than the app's connection.
+
+| Connection | Median | 95th percentile | Max |
+|---|---|---|---|
+| USB tethering | 4.0 ms | 9.6 ms | 10.3 ms |
+| Home Wi-Fi, first run | 21.4 ms | 39.8 ms | 67.7 ms |
+| Home Wi-Fi, second run | 6.1 ms | 8.4 ms | 117 ms (one spike) |
+| Tailscale, relayed through Singapore | 26.5 ms | 47.9 ms | 60.0 ms |
+| Bluetooth | 25.0 to 26.9 ms | 64 to 68 ms | 107 to 292 ms |
+
+USB tethering was steady and the fastest. Wi-Fi varied a lot between runs, from a 21 ms median to a 6 ms median on the same network a half hour later, so a single Wi-Fi number means little. Tailscale was not connected directly: `tailscale status` showed the traffic going through a relay in Singapore, which is why it sat at about 26 ms with no big spikes. On the same Wi-Fi it normally finds a direct path, which would be close to plain Wi-Fi. If Wi-Fi feels laggy, try the 5 GHz band, move closer to the router, or switch to USB tethering or a PC hotspot. These are single runs on one setup, so treat them as a guide, not a benchmark.
