@@ -1,5 +1,7 @@
 <div align="center">
 
+![AirDeck banner: wireless control, your way. Use your phone as a PC game controller with a virtual Xbox 360 gamepad over Wi-Fi.](assets/banner.svg)
+
 # AirDeck
 
 Use your phone as a PC game controller. AirDeck turns an Android phone or iPhone into a virtual Xbox 360 gamepad over Wi-Fi, with a full browser controller that needs no app.
@@ -11,8 +13,6 @@ Use your phone as a PC game controller. AirDeck turns an Android phone or iPhone
 ![Last Commit](https://img.shields.io/github/last-commit/horse-3903/AirDeck?style=flat-square)
 
 [Download the PC server](https://github.com/horse-3903/AirDeck-PC/releases) | [Download the Android app](https://github.com/horse-3903/AirDeck-Mobile/releases) | [Try it in your browser](https://horse-3903.github.io/demos/airdeck-demo.html) | [Docs](docs/README.md)
-
-![AirDeck phone game controller layout with two analog sticks, D-pad, face buttons, triggers and a connection badge](assets/controller.png)
 
 </div>
 
@@ -28,6 +28,8 @@ Run the server on your Windows PC, connect a phone, and your games see a normal 
 - **Tuned for the game** - suggested layouts for racing, platformers, shooters, fighting and party games.
 - **Feels right** - game rumble on your phone, tilt steering, custom response curves and three button styles.
 - **Made for sharing** - eight player slots, QR codes to join, and layouts that import and export as text.
+
+![AirDeck controller layout on a phone: two analog sticks, D-pad, face buttons, triggers and a connection badge](assets/controller.png)
 
 For every option, see the [feature guide](docs/features.md).
 
