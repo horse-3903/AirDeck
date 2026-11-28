@@ -1,0 +1,43 @@
+# Getting started
+
+## What you need
+
+- A Windows 10 or later PC
+- The [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) driver, for the virtual Xbox 360 mode
+- A phone on the same network as the PC (Android 8.0+ for the app, any modern browser otherwise)
+
+## Install the server
+
+1. Install ViGEmBus once and restart if it asks.
+2. Download `AirDeck-PC-<version>-win64.zip` from [Releases](https://github.com/horse-3903/AirDeck-PC/releases). Check it against `SHA256SUMS.txt` with `Get-FileHash -Algorithm SHA256 <file>` if you like.
+3. Unzip anywhere and run `AirDeck.exe`. Settings and profiles are saved next to it, so the folder is portable.
+
+## Connect a phone
+
+1. Press Start on the home screen. The server uses port 39268, or a free one if that is taken.
+2. Open the Connect device tab. It shows two QR codes: App and Browser.
+3. With the [Android app](https://github.com/horse-3903/AirDeck-Mobile), press Connect to PC and scan the App code, or type `ip:port`.
+4. With a browser, scan the Browser code or open `http://<pc-address>:<port>/`.
+5. The phone appears as a controller card. Open Input test to watch every input live.
+
+On Android Chrome the first touch makes the page fullscreen and landscape. iPhone Safari cannot go fullscreen in a tab, so use Share, then Add to Home Screen.
+
+## Use a phone hotspot
+
+If there is no shared Wi-Fi, turn on the hotspot on one phone and join the PC to it. Connect the same phone or another one to that network, and use the address the server shows for that adapter.
+
+## Input modes
+
+Set the mode in Preferences, General.
+
+| Mode | Needs | Controllers | Notes |
+|---|---|---|---|
+| Virtual Xbox 360 (ViGEm) | ViGEmBus driver | Up to 8 | Default. Slots 5 to 8 are DualShock 4 style and may not appear in XInput-only games. |
+| InputInjector | Windows 10+, Administrator, Developer Mode | Up to 8 | Experimental. Crashes on some systems, but the server survives. |
+| Keyboard and mouse | Nothing | 1 | Uses the active keymap profile. Games running as Administrator ignore it unless AirDeck does too. |
+
+## Safety
+
+AirDeck has no encryption or login. Anyone on the network who has the address can connect, so use it on networks you trust.
+
+Next: [features](features.md) and [layouts](layouts.md).
