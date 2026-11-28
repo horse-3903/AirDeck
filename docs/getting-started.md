@@ -3,7 +3,7 @@
 ## What you need
 
 - A Windows 10 or later PC
-- The [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) driver, for the virtual Xbox 360 mode
+- The [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) driver, for the virtual controller mode
 - A phone on the same network as the PC (Android 8.0+ for the app, any modern browser otherwise)
 
 ## Install the server
@@ -32,7 +32,7 @@ Set the mode in Preferences, General.
 
 | Mode | Needs | Controllers | Notes |
 |---|---|---|---|
-| Virtual Xbox 360 (ViGEm) | ViGEmBus driver | Up to 8 | Default. Slots 5 to 8 are DualShock 4 style and may not appear in XInput-only games. |
+| Virtual controller (ViGEm) | ViGEmBus driver | Up to 8 | Default. Choose Xbox 360 or PlayStation (DualShock 4) under Controller type. In Xbox mode slots 5 to 8 are DualShock 4 style and may not appear in XInput-only games. |
 | InputInjector | Windows 10+, Administrator, Developer Mode | Up to 8 | Experimental. Crashes on some systems, but the server survives. |
 | Keyboard and mouse | Nothing | 1 | Uses the active keymap profile. Games running as Administrator ignore it unless AirDeck does too. |
 

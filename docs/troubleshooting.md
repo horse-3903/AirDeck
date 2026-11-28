@@ -10,7 +10,8 @@
 
 ## A game does not see the controller
 
-- Check Preferences, General, is on Virtual Xbox 360 and that ViGEmBus is installed.
+- Check Preferences, General, is on Virtual Controller and that ViGEmBus is installed.
+- If the game only supports XInput, set Controller type to Xbox 360. A PlayStation pad needs the game to support DualShock 4.
 - Slots 5 to 8 are DualShock 4 style and may not appear in XInput-only games.
 - Open Windows `joy.cpl` or the server's Input test to confirm input arrives.
 
@@ -28,7 +29,7 @@ Games running as Administrator ignore input from a normal app. Run AirDeck as ad
 
 ## InputInjector crashes
 
-The InputInjector mode is experimental and crashes on some systems. The server survives, so switch to Virtual Xbox 360.
+The InputInjector mode is experimental and crashes on some systems. The server survives, so switch to the Virtual Controller mode.
 
 ## Vibration does nothing
 

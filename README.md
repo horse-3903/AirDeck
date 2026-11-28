@@ -1,13 +1,13 @@
 <div align="center">
 
-![AirDeck banner: wireless control, your way. Use your phone as a PC game controller with a virtual Xbox 360 gamepad over Wi-Fi.](assets/banner.svg)
+![AirDeck banner: wireless control, your way. Use your phone as a PC game controller with a virtual Xbox 360 or PlayStation DualShock 4 gamepad over Wi-Fi.](assets/banner.svg)
 
 # AirDeck
 
-Use your phone as a PC game controller. AirDeck turns an Android phone or iPhone into a virtual Xbox 360 gamepad over Wi-Fi, with a full browser controller that needs no app.
+Use your phone as a PC game controller. AirDeck turns an Android phone or iPhone into a virtual Xbox 360 or PlayStation gamepad over Wi-Fi, with a full browser controller that needs no app.
 
 ![Windows](https://img.shields.io/badge/Windows-10%2B-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Xbox 360](https://img.shields.io/badge/Virtual-Xbox%20360-107C10?style=flat-square&logo=xbox&logoColor=white)
+![Emulates](https://img.shields.io/badge/Emulates-Xbox%20360%20%7C%20DualShock%204-107C10?style=flat-square&logo=xbox&logoColor=white)
 ![Phones](https://img.shields.io/badge/Phones-Android%20%7C%20iPhone-3DDC84?style=flat-square)
 ![License](https://img.shields.io/github/license/horse-3903/AirDeck?style=flat-square)
 ![Last Commit](https://img.shields.io/github/last-commit/horse-3903/AirDeck?style=flat-square)
@@ -22,7 +22,7 @@ Use your phone as a PC game controller. AirDeck turns an Android phone or iPhone
 
 Run the server on your Windows PC, connect a phone, and your games see a normal Xbox controller. Up to eight phones can join at once, so local multiplayer needs nothing but phones. Use the Android app, or open the server's address in any phone browser. iPhones work through the browser.
 
-- **A real Xbox 360 controller** - games see it through the ViGEm driver, with working triggers, sticks and D-pad.
+- **Xbox or PlayStation, your pick** - choose how games detect your phone: as an Xbox 360 controller or a DualShock 4. PlayStation mode brings PlayStation button prompts and support in games that have it.
 - **App or browser** - the browser controller has the same layout editor and settings as the app.
 - **Fully editable** - move, resize, hide and group every control, then save the result as a named layout.
 - **Tuned for the game** - suggested layouts for racing, platformers, shooters, fighting and party games.
@@ -60,7 +60,7 @@ The phone and PC need to share a network. Details and fixes are in [getting star
 | Part | Requirement |
 |---|---|
 | PC | Windows 10 or later, 64-bit |
-| Virtual Xbox 360 mode | [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) driver |
+| Virtual controller mode | [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) driver |
 | Android phone | Android 8.0 or later, for the app. Any modern browser works without it |
 | iPhone | Safari, through the browser controller |
 | Network | Phone and PC on the same network, or a phone hotspot the PC has joined |

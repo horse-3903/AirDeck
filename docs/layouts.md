@@ -34,6 +34,8 @@ Racing, Platformer, Shooter, Fighting and Party games ship with placement and a 
 | Shooter | Floating left stick with a wide touch area, custom stick curve, drag triggers, stick click on a short hold |
 | Fighting | Wider diagonal zone, crisp haptics, button triggers |
 | Party games | Larger dead zone, large forgiving left stick area, gentle haptics |
+| One-handed (right) and (left) | Stick, face buttons and triggers stacked within reach of one thumb, mirrored for the other hand |
+| Large and forgiving | Big controls, wide dead zone, large touch areas and strong haptics for tremor or limited reach |
 
 ## Per-layout settings
 
