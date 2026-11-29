@@ -38,18 +38,9 @@ On the same PC, a round trip is usually under a millisecond, so anything larger 
 
 Nothing here times a touch on the phone through to a game reacting, and the numbers come from a single run. The roadmap lists a latency history graph and published measurements for jitter.
 
-## Bluetooth test
+## Bluetooth
 
-AirDeck cannot play over Bluetooth yet. To see whether it would be practical, the Android app has an experimental echo server and `tools/bt_latency_test.ps1` times a Bluetooth round trip to it.
-
-1. Pair the phone with the PC in Windows settings.
-2. In the app, open Settings, Connection, Experimental, and switch on Bluetooth latency test until it says Waiting for the PC.
-3. Run it with Windows PowerShell 5.1 (not PowerShell 7):
-
-```bash
-powershell.exe -File tools/bt_latency_test.ps1 -List
-powershell.exe -File tools/bt_latency_test.ps1 -Device "S25" -Count 200
-```
+Bluetooth works for playing (turn on Allow connections over Bluetooth in the PC app, pair the phone, then use Connect via Bluetooth in the app), and the live readout shows its latency like any other connection. The numbers below come from an earlier echo test, before the real link existed.
 
 Two runs on one phone and PC, with the screen on and nothing else playing over Bluetooth:
 
@@ -62,7 +53,7 @@ The typical round trip is about 25 ms and the best case is about 9 ms, but one i
 
 ## Comparing connections
 
-The same phone and PC, measured with the live readout (the debug log summary after about a minute, 120 pings). The PC was on wired Ethernet and the phone's screen was on. Bluetooth comes from the test script above, which times a plain echo rather than the app's connection.
+The same phone and PC, measured with the live readout (the debug log summary after about a minute, 120 pings). The PC was on wired Ethernet and the phone's screen was on. Bluetooth comes from the earlier echo test, which timed a plain echo rather than the app's connection.
 
 | Connection | Median | 95th percentile | Max |
 |---|---|---|---|
