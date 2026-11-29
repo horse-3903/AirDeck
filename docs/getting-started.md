@@ -15,9 +15,9 @@
 ## Connect a phone
 
 1. Press Start on the home screen. The server uses port 39268, or a free one if that is taken.
-2. Open the Connect device tab. It shows one QR code and the list of addresses. Pick the address that matches how your phone connects.
-3. With the [Android app](https://github.com/horse-3903/AirDeck-Mobile), press Connect to PC and scan the code, or type `ip:port`.
-4. With a browser, scan the same code with the phone camera, or open `http://<pc-address>:<port>/`.
+2. Open the Connect device tab. It shows a six digit join code and a QR code for each way your phone could reach the PC, such as Local network, USB cable or VPN. Use the card that matches how your phone connects.
+3. With the [Android app](https://github.com/horse-3903/AirDeck-Mobile), press Connect to PC and scan the code. To type it instead, enter `ip:port` and the join code.
+4. With a browser, scan the same code with the phone camera. The page opens and joins by itself. If you open the address by hand, it asks for the join code.
 5. The phone appears as a controller card. Open Input test to watch every input live.
 
 On Android Chrome the first touch makes the page fullscreen and landscape. iPhone Safari cannot go fullscreen in a tab, so use Share, then Add to Home Screen.
@@ -35,6 +35,10 @@ Set the mode in Preferences, General.
 | Virtual controller (ViGEm) | ViGEmBus driver | Up to 8 | Default. Choose Xbox 360 or PlayStation (DualShock 4) under Controller type. In Xbox mode slots 5 to 8 are DualShock 4 style and may not appear in XInput-only games. |
 | InputInjector | Windows 10+, Administrator, Developer Mode | Up to 8 | Experimental. Crashes on some systems, but the server survives. |
 | Keyboard and mouse | Nothing | 1 | Uses the active keymap profile. Games running as Administrator ignore it unless AirDeck does too. |
+
+## Bluetooth
+
+Turn on Allow connections over Bluetooth in Preferences, General, and restart the server. Pair your phone with the PC in Windows settings. In the app, press Connect over Bluetooth, choose the PC, and enter the join code. It is slower and less steady than Wi-Fi or USB tethering, and only the Android app can use it.
 
 ## Safety
 

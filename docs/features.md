@@ -4,13 +4,16 @@ Both the Android app and the browser controller have the features below unless n
 
 ## The server
 
-- **Xbox or PlayStation, per controller** - each controller card has a button to switch that device between an Xbox 360 pad (XInput) and a PlayStation DualShock 4, and the choice is remembered for that device. Preferences, Controller type sets the default for new devices. A DualShock 4 gives PlayStation button prompts in games that support it, but XInput-only games may not see it. Xbox pads use controller numbers 1 to 4 and DualShock 4 pads use 5 to 8. If PlayStation is the default and nothing is set to Xbox, DualShock 4 pads can use all eight.
-- **Slots** - each phone gets a slot from 1 to 8 with its own colour. Switching a controller between Xbox and DualShock 4 can change its slot number, and the phone is told.
+- **Xbox or PlayStation, per controller** - each controller card has a button to switch that device between an Xbox 360 pad (XInput) and a PlayStation DualShock 4, and the choice is remembered for that device. Preferences, Controller type sets the default for new devices. A DualShock 4 gives PlayStation button prompts in games that support it, but XInput-only games may not see it. Any controller number can be either type, with at most four Xbox pads at a time because Windows only has four XInput numbers.
+- **Slots** - each phone gets a controller number from 1 to 8 with its own colour. Switching between Xbox and DualShock 4 keeps the number.
 - **Approve new devices** - an optional prompt on the PC before a new address can connect. Allow once, or Always allow to remember it, and forget remembered devices in Preferences.
 - **Latency readout** - each controller card shows the round trip time to its device, measured twice a second. Hover it for the best, average and worst of the last 120 pings.
 - **Server page** - slot cards show address, protocol and output type. Input test draws every stick, trigger and button live.
 - **Restart and Stop** - Restart drops every client, releases the virtual pads and listens again on the same port. Stop shuts the server down without leaving the page, and the button then reads Start server.
-- **Connect device** - one QR code that works two ways (the AirDeck app reads it to connect, and a phone camera opens the browser controller), plus a list of the PC's addresses labelled by connection type, and one-click copy.
+- **Connect device** - a join code and a card with its own QR code for every usable address, labelled by connection type. The AirDeck app reads the code to connect and a phone camera opens the browser controller.
+- **Join code** - a six digit code, shown on the Connect device page and built into the QR codes. Devices must send it to join, so a stranger who finds the address cannot connect. It changes each time the server starts, or press New code. Turn it off in Preferences.
+- **Bluetooth** - an optional way to connect the Android app over Bluetooth. Slower and less steady than Wi-Fi.
+- **Ping on every device** - the PC measures the round trip twice a second and shows it on the controller card, and the app and browser show it in the connection badge.
 - **Clean start** - starting or restarting removes every leftover virtual pad, so the first controller is XInput 1. Windows asks for administrator approval once. If the first controller still gets another number, the server restarts once.
 - **Several controllers per device** - off by default, so one phone holds one controller.
 - **Tray** - closing the window while the server runs keeps it in the tray, with a toast that has a Stop button.
