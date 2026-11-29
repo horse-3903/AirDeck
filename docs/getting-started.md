@@ -15,9 +15,9 @@
 ## Connect a phone
 
 1. Press Start on the home screen. The server uses port 39268, or a free one if that is taken.
-2. Open the Connect device tab. It shows two QR codes: App and Browser.
-3. With the [Android app](https://github.com/horse-3903/AirDeck-Mobile), press Connect to PC and scan the App code, or type `ip:port`.
-4. With a browser, scan the Browser code or open `http://<pc-address>:<port>/`.
+2. Open the Connect device tab. It shows one QR code and the list of addresses. Pick the address that matches how your phone connects.
+3. With the [Android app](https://github.com/horse-3903/AirDeck-Mobile), press Connect to PC and scan the code, or type `ip:port`.
+4. With a browser, scan the same code with the phone camera, or open `http://<pc-address>:<port>/`.
 5. The phone appears as a controller card. Open Input test to watch every input live.
 
 On Android Chrome the first touch makes the page fullscreen and landscape. iPhone Safari cannot go fullscreen in a tab, so use Share, then Add to Home Screen.

@@ -27,7 +27,7 @@ Run the server on your Windows PC, connect a phone, and your games see a normal 
 - **Fully editable** - move, resize, hide and group every control, then save the result as a named layout.
 - **Tuned for the game** - suggested layouts for racing, platformers, shooters, fighting and party games.
 - **Feels right** - game rumble on your phone, tilt steering, custom response curves and three button styles.
-- **Made for sharing** - eight player slots, QR codes to join, and layouts that import and export as text.
+- **Made for sharing** - eight player slots, one QR code to join from the app or a camera, and layouts that import and export as text.
 
 ![AirDeck controller layout on a phone: two analog sticks, D-pad, face buttons, triggers and a connection badge](assets/controller.png)
 
